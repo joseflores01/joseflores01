@@ -22,7 +22,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 
 - **🌐 Frontend & Design:** JavaScript, React.js, Redux, HTML5, CSS3, WebGL, Figma, Adobe XD
 - **⚙️ Backend & APIs:** Node.js, Express.js, Python, Java, C, RESTful APIs
-- **📊 Data Science & ML:** Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras
+- **📊 Data Science & ML:** Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras, Tableau
 - **☁️ Cloud & DevOps:** AWS (Certified Cloud Practitioner), IBM Cloud, Docker, Kubernetes, Git, Postman
 - **🗄️ Databases:** MongoDB, SQL
 
