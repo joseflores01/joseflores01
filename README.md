@@ -10,7 +10,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 
 - 🎓 I have a B.S. in Computer Science from UCF (*Go Knights! ⚔️*) and am currently working on my M.S. in Data Science at Eastern University.
 - 🔭 I’m currently working on machine learning projects and cloud infrastructure,
-- 🌱 I’m currently learning Django
+- 🌱 I’m currently learning Django 
 - 👯 I’m looking to collaborate on impactful, mission-driven projects
 - 🤔 I’m interested in Full Stack development, Machine Learning, and Computer Graphics
 - 💬 Ask me about CS, tech, UCF Knight life, or whatever's on your mind.
