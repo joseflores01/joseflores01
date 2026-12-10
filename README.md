@@ -17,7 +17,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 - 📫 How to reach me: [email](mailto:joseflores01@outlook.com)
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: I build and fly radio controlled airplanes ✈️
-
+ 
 ## 🛠️ Tech Stack & Tools
 
 - **🌐 Frontend & Design:** JavaScript, React.js, Redux, HTML5, CSS3, WebGL, Figma, Adobe XD
