@@ -9,7 +9,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 ## 👨‍💻 About Me
 
 - 🎓 I have a B.S. in Computer Science from UCF (*Go Knights! ⚔️*) and am currently working on my M.S. in Data Science at Eastern University.
-- 🔭 I’m currently working on machine learning projects and cloud infrastructure,
+- 🔭 I’m currently building ML pipelines and cloud-backed apps.
 - 🌱 I’m currently learning Django 
 - 👯 I’m looking to collaborate on impactful, mission-driven projects
 - 🤔 I’m interested in Full Stack development, Machine Learning, and Computer Graphics
@@ -20,9 +20,11 @@ I’m a software developer passionate about tech and innovation who constantly e
  
 ## 🛠️ Tech Stack & Tools
 
-- **🌐 Frontend & Design:** JavaScript, React.js, Redux, HTML5, CSS3, WebGL, Figma, Adobe XD
-- **⚙️ Backend & APIs:** Node.js, Express.js, Python, Java, C, RESTful APIs
-- **📊 Data Science & ML:** Python, Pandas, NumPy, Scikit-Learn, TensorFlow, Keras, Tableau
+
+- **💻 Languages** JavaScript, Python, Java, C, SQL
+- **🌐 Frontend & UI/UX:** React.js, Redux, HTML5, CSS3, WebGL, Figma, Adobe XD
+- **⚙️ Backend & APIs:** Node.js, Express.js, RESTful APIs
+- **📊 Data Science & ML:** Pandas, NumPy, Scikit-Learn, TensorFlow / Keras, Tableau
 - **☁️ Cloud & DevOps:** AWS (Certified Cloud Practitioner), IBM Cloud, Docker, Kubernetes, Git, Postman
 - **🗄️ Databases:** MongoDB, SQL
 
