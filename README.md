@@ -8,7 +8,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 
 ## 👨‍💻 About Me
 
-- 🎓 I have a B.S. in Computer Science from UCF (*Go Knights! ⚔️*) and am currently working on my M.S. in Data Science at Eastern University.
+- 🎓 I have a B.S. in Computer Science from UCF (*Go Knights! ⚔️*) and an M.S. in Data Science from Eastern University.
 - 🔭 I’m currently building ML pipelines and cloud-backed apps.
 - 🌱 I’m currently learning Django
 - 👯 I’m looking to collaborate on impactful, mission-driven projects
