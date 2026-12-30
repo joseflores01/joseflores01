@@ -26,7 +26,7 @@ I’m a software developer passionate about tech and innovation who constantly e
 - **⚙️ Backend & APIs:** Node.js, Express.js, RESTful APIs
 - **📊 Data Science & ML:** Pandas, NumPy, Scikit-Learn, TensorFlow / Keras, Tableau
 - **☁️ Cloud & DevOps:** AWS (Certified Cloud Practitioner), IBM Cloud, Docker, Kubernetes, Git, Postman
-- **🗄️ Databases:** MongoDB, SQL
+- **🗄️ Databases:** MongoDB, PosgreSQL
 
 ## 📝 Articles & Tutorials
 
